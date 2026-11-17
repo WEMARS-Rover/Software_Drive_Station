@@ -2,10 +2,8 @@ import React, { useEffect, useState } from 'react';
 import WeMars from "../images/WE_Mars.jpg";
 import ButtonLink from '../components/buttonLink.js'
 
-
-
-
-function canData() {
+// redundant navbar component: can be ignored
+function CanData() {
 
     return (
         <div className="bg-slate-100 h-screen w-full">
@@ -22,4 +20,4 @@ function canData() {
     );
 }
 
-export default canData;
+export default CanData;
