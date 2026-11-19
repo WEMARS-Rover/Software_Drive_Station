@@ -2,6 +2,7 @@ import React, { useState } from 'react';
 import { Link, Routes, Route } from "react-router-dom";
 import CameraPage from './pages/Cameras.js';
 import Sensors from './pages/Sensors.js';
+import Automation from './pages/Automation.jsx';
 import WeMars from "./images/WE_Mars.jpg";
 
 function App() {
@@ -84,6 +85,7 @@ function App() {
           <Route index element={<CameraPage />} />
           <Route path="/cameras" element={<CameraPage />} />
           <Route path="/sensors" element={<Sensors />} />
+          <Route path="/automation" element={<Automation/>} />
         </Routes>
       </div>
     </div>
