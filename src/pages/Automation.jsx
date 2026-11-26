@@ -9,7 +9,7 @@ import {
     CardHeader,
     CardTitle,
 } from "../components/ui/card.jsx";
-import Xtscancodes from "novnc/core/input/xtscancodes";
+import { Label } from "../components/ui/label.jsx";
 
 function Automation(){
     return(
@@ -27,27 +27,30 @@ function Automation(){
                 <CardAction>
                     <Button>Drive Forward</Button>
                     <Input type={"number"}></Input>
+                    meters
                 </CardAction>
 
                 <CardAction>
                     <Button>Drive Backwards</Button>
                     <Input type={"number"}></Input>
+                    meters
                 </CardAction>
 
                 <CardAction>
                     <Button>Rotate</Button>
                     <Input type={"number"}></Input>
+                    degrees
                 </CardAction>
 
                 <CardAction>
                     <Button>Rotate and Drive</Button>
-                    <Input type={"number"}></Input>
-                    <Input type={"number"}></Input>
+                    <Input type={"number"}></Input> meters
+                    <Input type={"number"}></Input> degrees
                 </CardAction>
 
                 <CardAction>
                     <Button>Face Bearing</Button>
-                    <Input type={"number"}></Input>
+                    <Input type={"number"}></Input> degrees
                 </CardAction>
 
                 <CardAction>
@@ -61,7 +64,7 @@ function Automation(){
                 <CardAction>
                     <Button>Drive to Waypoint</Button>
                     {/*I don't actually know whether GNSS coords are a number*/}
-                    <Input type={"number"}></Input>
+                    <Input type={"number"}></Input> GNSS coordinates
                 </CardAction>
 
                 <CardAction>
@@ -93,13 +96,13 @@ function Automation(){
 
                 <CardAction>
                     <Button>EFF Position</Button>
-                    <Input type={"number"}></Input>
-                    <Input type={"number"}></Input>
+                    <Input type={"number"}></Input> height above ground
+                    <Input type={"number"}></Input> distance from rover
                 </CardAction>
 
                 <CardAction>
                     <Button>EFF Open</Button>
-                    <Input type={"number"}></Input>
+                    <Input type={"number"}></Input> cm
                 </CardAction>
 
                 <CardAction>
@@ -112,7 +115,8 @@ function Automation(){
 
                 <CardAction>
                     <Button>EFF Pickup</Button>
-                    {/*Some kind of input for location*/}
+                    <Input type={"number"}></Input> height above ground
+                    <Input type={"number"}></Input> distance from rover
                 </CardAction>
 
                 <CardAction>
@@ -121,13 +125,14 @@ function Automation(){
 
                 <CardAction>
                     <Button>EFF Set Down</Button>
-                    {/*Some kind of input for location*/}
+                    <Input type={"number"}></Input> height above ground
+                    <Input type={"number"}></Input> distance from rover
                 </CardAction>
 
                 <CardAction>
                     <Button>EFF Press Marked Button</Button>
-                    <Input type={"number"}></Input>
-                    <Input type={"number"}></Input>
+                    <Input type={"number"}></Input> Aruco marker 1
+                    <Input type={"number"}></Input> Aruco marker 2
                 </CardAction>
             </Card>
         </>
