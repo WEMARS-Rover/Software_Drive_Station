@@ -1,37 +1,135 @@
-import { Button } from "../components/ui/button.jsx"
+import { Button } from "../components/ui/button.jsx";
+import { Input } from "../components/ui/input.jsx";
+import {
+    Card,
+    CardAction,
+    CardContent,
+    CardDescription,
+    CardFooter,
+    CardHeader,
+    CardTitle,
+} from "../components/ui/card.jsx";
+import Xtscancodes from "novnc/core/input/xtscancodes";
 
 function Automation(){
     return(
         <>
             {/*Regular buttons*/}
-            <div>
-                <Button>Store Home</Button>
-                <Button>Drive Forward</Button>
-                <Button>Drive Backwards</Button>
-                <Button>Rotate</Button>
-                <Button>Rotate and Drive</Button>
-                <Button>Face Bearing</Button>
-                <Button>Report Bearing</Button>
-                <Button>Report GNSS</Button>
-                <Button>Drive to Waypoint</Button>
-                <Button>Drive to Marked Waypoint</Button>
-                <Button>Read and Store Markers</Button>
-                <Button>Retrieve Markers</Button>
-            </div>
+            <Card>
+                <CardHeader>
+                    <CardTitle>Navigation</CardTitle>
+                </CardHeader>
+
+                <CardAction>
+                    <Button>Store Home</Button>
+                </CardAction>
+
+                <CardAction>
+                    <Button>Drive Forward</Button>
+                    <Input type={"number"}></Input>
+                </CardAction>
+
+                <CardAction>
+                    <Button>Drive Backwards</Button>
+                    <Input type={"number"}></Input>
+                </CardAction>
+
+                <CardAction>
+                    <Button>Rotate</Button>
+                    <Input type={"number"}></Input>
+                </CardAction>
+
+                <CardAction>
+                    <Button>Rotate and Drive</Button>
+                    <Input type={"number"}></Input>
+                    <Input type={"number"}></Input>
+                </CardAction>
+
+                <CardAction>
+                    <Button>Face Bearing</Button>
+                    <Input type={"number"}></Input>
+                </CardAction>
+
+                <CardAction>
+                    <Button>Report Bearing</Button>
+                </CardAction>
+
+                <CardAction>
+                    <Button>Report GNSS</Button>
+                </CardAction>
+
+                <CardAction>
+                    <Button>Drive to Waypoint</Button>
+                    {/*I don't actually know whether GNSS coords are a number*/}
+                    <Input type={"number"}></Input>
+                </CardAction>
+
+                <CardAction>
+                    <Button>Drive to Marked Waypoint</Button>
+                </CardAction>
+
+                <CardAction>
+                    <Button>Read and Store Markers</Button>
+                </CardAction>
+
+                <CardAction>
+                    <Button>Retrieve Markers</Button>
+                </CardAction>
+            </Card>
             <br/>
             {/*End effector buttons*/}
-            <div >
-                <Button>EFF Max Height</Button>
-                <Button>EFF Min Height</Button>
-                <Button>EFF Position</Button>
-                <Button>EFF Open</Button>
-                <Button>EFF Close</Button>
-                <Button>EFF Report</Button>
-                <Button>EFF Pickup</Button>
-                <Button>EFF Squeeze</Button>
-                <Button>EFF Set Down</Button>
-                <Button>EFF Press Marked Button</Button>
-            </div>
+            <Card>
+                <CardHeader>
+                    <CardTitle>End Effector</CardTitle>
+                </CardHeader>
+
+                <CardAction>
+                    <Button>EFF Max Height</Button>
+                </CardAction>
+
+                <CardAction>
+                    <Button>EFF Min Height</Button>
+                </CardAction>
+
+                <CardAction>
+                    <Button>EFF Position</Button>
+                    <Input type={"number"}></Input>
+                    <Input type={"number"}></Input>
+                </CardAction>
+
+                <CardAction>
+                    <Button>EFF Open</Button>
+                    <Input type={"number"}></Input>
+                </CardAction>
+
+                <CardAction>
+                    <Button>EFF Close</Button>
+                </CardAction>
+
+                <CardAction>
+                    <Button>EFF Report</Button>
+                </CardAction>
+
+                <CardAction>
+                    <Button>EFF Pickup</Button>
+                    {/*Some kind of input for location*/}
+                </CardAction>
+
+                <CardAction>
+                    <Button>EFF Squeeze</Button>
+                </CardAction>
+
+                <CardAction>
+                    <Button>EFF Set Down</Button>
+                    {/*Some kind of input for location*/}
+                </CardAction>
+
+                <CardAction>
+                    <Button>EFF Press Marked Button</Button>
+                    <Input type={"number"}></Input>
+                    <Input type={"number"}></Input>
+                </CardAction>
+            </Card>
         </>
     )
 }
